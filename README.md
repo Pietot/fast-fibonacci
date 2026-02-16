@@ -2,7 +2,7 @@
 
 ![Location](https://img.shields.io/badge/Made_in-France-red?labelColor=blue)
 ![Language](https://img.shields.io/badge/Language-Rust-black?labelColor=f74c00)
-![GitHub release (latest by date)](https://img.shields.io/github/v/release/Pietot/rust-figonacci)
+![GitHub release (latest by date)](https://img.shields.io/github/v/release/Pietot/rust-fibonacci)
 
 This repo is a simple implementation of the fastest algorithm (I found) to compute the largest Fibonacci numbers under a second. It's uses GMP (GNU Multiple Precision Arithmetic Library) via the `rug` crate to handle large integers efficiently.
 
